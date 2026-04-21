@@ -1,0 +1,13 @@
+services:
+  api:
+    ports:
+      - 8000:8000
+    build:
+      context: ml
+      dockerfile: dockerfile
+  web:
+    ports:
+      - 3000:3000
+    build:
+      context: web
+      dockerfile: dockerfile
